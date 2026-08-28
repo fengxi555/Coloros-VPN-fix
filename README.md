@@ -1,3 +1,5 @@
+
+
 # ColorOS VPN Fix
 
 用于修复 ColorOS 分身用户 VPN UID 范围覆盖问题的 LSPosed/libxposed 模块。
@@ -53,7 +55,7 @@
 
 开启日志后，模块会通过日志 Provider 直接写入应用私有文件 `clone-vpn-fix.log`，不再把诊断日志缓存到 `Settings.Global`。
 
-私有日志文件达到 4 MiB 后会轮转为 `clone-vpn-fix.log.bak`。导出日志时会同时包含 `.bak` 和当前日志文件。
+私有日志文件超过 4 MiB 后会轮转为 `clone-vpn-fix.log.bak`。导出日志时会同时包含 `.bak` 和当前日志文件。
 
 日志 Provider 只允许应用自身、Android `system` UID 或 root 调用。
 
